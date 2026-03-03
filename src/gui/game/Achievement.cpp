@@ -221,7 +221,6 @@ AllAchievement::AllAchievement() {
         requiredElements.push_back(PT_NEUT);
         requiredElements.push_back(PT_NICE);
         requiredElements.push_back(PT_NITR);
-        requiredElements.push_back(PT_NONE);
         requiredElements.push_back(PT_NSCN);
         requiredElements.push_back(PT_NTCT);
         requiredElements.push_back(PT_NWHL);
